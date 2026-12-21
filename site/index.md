@@ -80,19 +80,25 @@ description: HomePowerPlanner.org
   
   <div class="benefit-row">
     <h3>Environmental & Public Health</h3>
-    <img src="{{ "/assets/68d736b3861a65e2ae3064b1_Enviorment.png" | relative_url }}" alt="Environment" />
+    <div class="icon-cell">
+      <img src="{{ "/assets/68d736b3861a65e2ae3064b1_Enviorment.png" | relative_url }}" alt="Environment" />
+    </div>
     <p>The Home Power Planner saves homeowners about $2,000 to $9,000 per home at a minimum, and up to $30,000 if major utility upgrades are needed. It also reduces overall costs by avoiding unnecessary grid investments.</p>
   </div>
   
   <div class="benefit-row">
     <h3>Equity</h3>
-    <img src="{{ "/assets/68d736b3c08ee78af13fa870_Equity.png" | relative_url }}" alt="Equity" />
+    <div class="icon-cell">
+      <img src="{{ "/assets/68d736b3c08ee78af13fa870_Equity.png" | relative_url }}" alt="Equity" />
+    </div>
     <p>The Home Power Planner creates accessible electrification paths, helping disadvantaged communities avoid costly planning and enabling affordable, inclusive energy transitions.</p>
   </div>
   
   <div class="benefit-row">
     <h3>Lower Costs</h3>
-    <img src="{{ "/assets/68d736b3e02d03041fb1f20d_Afforrdable.png" | relative_url }}" alt="Affordable" />
+    <div class="icon-cell">
+      <img src="{{ "/assets/68d736b3e02d03041fb1f20d_Afforrdable.png" | relative_url }}" alt="Affordable" />
+    </div>
     <p>The Home Power Planner supports electrification, removing unvented combustion, improving indoor air quality, and advancing healthier, more sustainable communities.</p>
   </div>
 </div>
