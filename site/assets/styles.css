@@ -247,10 +247,8 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
 
 /* EPIC Video */
 .epic-video {
-  background: var(--bg);
-  max-width: 954px;
+  max-width: 874px;
   margin: 0 auto;
-  padding: 57px 40px 0;
 }
 
 .epic-video iframe {
@@ -625,6 +623,20 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
     order: -1;
   }
   
+  .summary-card {
+    grid-template-columns: 1fr;
+    padding: 30px 30px 0;
+  }
+  
+  .summary-header h2 {
+    width: auto;
+  }
+  
+  .summary-content p {
+    padding-left: 0;
+    margin-bottom: 30px;
+  }
+  
   .goals-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -696,10 +708,6 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
     font-size: 1.8rem;
   }
   
-  .epic-video {
-    padding: 30px 20px 0;
-  }
-
   .goals-grid {
     grid-template-columns: 1fr;
   }

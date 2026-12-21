@@ -49,17 +49,17 @@ description: HomePowerPlanner.org
       <p>Develop a business model and commercialization plan for the tool.</p>
     </div>
   </div>
-</div>
 
-<!-- EPIC Video -->
-<div class="epic-video">
-  <iframe
-    src="https://www.youtube.com/embed/YaNqwLBV9Eo?si=kcEKP1UAnWryD4eE"
-    title="YouTube video player"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen
-  ></iframe>
+  <!-- EPIC Video -->
+  <div class="epic-video">
+    <iframe
+      src="https://www.youtube.com/embed/YaNqwLBV9Eo?si=kcEKP1UAnWryD4eE"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </div>
 </div>
 
 <!-- The Issue / Project Innovation -->
