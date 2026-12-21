@@ -245,6 +245,22 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
   margin-top: 31px;
 }
 
+/* EPIC Video */
+.epic-video {
+  background: var(--bg);
+  max-width: 954px;
+  margin: 0 auto;
+  padding: 57px 40px 0;
+}
+
+.epic-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 10px;
+}
+
 /* Issue/Innovation Section */
 .two-column {
   display: grid;
@@ -680,6 +696,10 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
     font-size: 1.8rem;
   }
   
+  .epic-video {
+    padding: 30px 20px 0;
+  }
+
   .goals-grid {
     grid-template-columns: 1fr;
   }

@@ -51,6 +51,17 @@ description: HomePowerPlanner.org
   </div>
 </div>
 
+<!-- EPIC Video -->
+<div class="epic-video">
+  <iframe
+    src="https://www.youtube.com/embed/YaNqwLBV9Eo?si=kcEKP1UAnWryD4eE"
+    title="YouTube video player"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+</div>
+
 <!-- The Issue / Project Innovation -->
 <div class="two-column">
   <div class="column-box">
