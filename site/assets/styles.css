@@ -245,6 +245,20 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
   margin-top: 31px;
 }
 
+/* EPIC Video */
+.epic-video {
+  max-width: 874px;
+  margin: 0 auto;
+}
+
+.epic-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 10px;
+}
+
 /* Issue/Innovation Section */
 .two-column {
   display: grid;
@@ -609,6 +623,20 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
     order: -1;
   }
   
+  .summary-card {
+    grid-template-columns: 1fr;
+    padding: 30px 30px 0;
+  }
+  
+  .summary-header h2 {
+    width: auto;
+  }
+  
+  .summary-content p {
+    padding-left: 0;
+    margin-bottom: 30px;
+  }
+  
   .goals-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -620,12 +648,25 @@ img { border: 0; vertical-align: middle; max-width: 100%; display: inline-block;
   
   .benefit-row {
     grid-template-columns: 1fr;
+    gap: 20px;
     text-align: center;
     padding: 30px;
   }
   
+  .benefit-row .icon-cell {
+    width: 100px;
+    height: 100px;
+    padding: 15px;
+    justify-self: center;
+  }
+  
+  .benefit-row .icon-cell img {
+    max-width: 100%;
+  }
+  
   .benefit-row p {
     margin-left: 0;
+    margin-top: 0;
   }
   
   .footer {
