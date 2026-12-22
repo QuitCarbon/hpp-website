@@ -54,7 +54,7 @@ description: HomePowerPlanner.org
   <div class="epic-video">
     <iframe
       src="https://www.youtube.com/embed/YaNqwLBV9Eo?si=kcEKP1UAnWryD4eE"
-      title="YouTube video player"
+      title="EPIC Home Power Planner project video"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       referrerpolicy="strict-origin-when-cross-origin"
       allowfullscreen
